@@ -20,7 +20,9 @@ pública. De ahí salen tres reglas que no son opinables:
 - **La validación en el cliente es cortesía, no seguridad.** Lo único que de
   verdad protege los datos son las políticas RLS y las restricciones de
   Postgres. Si agregas una regla de negocio sobre plata, agrégala también en
-  `supabase/01-endurecer-esquema.sql`.
+  el guion de `supabase/` que le toca (`01-endurecer-esquema.sql` para ventas y
+  fiados; `02` en adelante para planes, pagos y cuenta) o en uno nuevo con el
+  número siguiente.
 - **No metas dependencias que necesiten Node en tiempo de ejecución.**
 
 ## El prefijo de ruta (`/mi-bodega-digital`) rompe cosas en silencio
